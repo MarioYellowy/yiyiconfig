@@ -77,12 +77,14 @@
           ensure_final_newline_on_save = true;
         };
         TypeScript = {
-          language_servers = ["vtsls"];
+          language_servers = ["vtsls" "eslint" "!typescript-language-server"];
           format_on_save = "on";
-          formatter = {
-            language_server = {
-              name = "vtsls";
-            };
+          formatter = [
+            {code_action = "source.fixAll.eslint";}
+            "prettier"
+          ];
+          prettier = {
+            allowed = true;
           };
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
