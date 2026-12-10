@@ -8,11 +8,11 @@
 }:
 stdenv.mkDerivation rec {
   pname = "surrealdb-bin";
-  version = "3.2.4";
+  version = "3.3.5";
 
   src = fetchurl {
     url = "https://github.com/surrealdb/surrealdb/releases/download/v${version}/surreal-v${version}.linux-amd64.tgz";
-    hash = "sha256:aaf9c8d388248db63e10300385c94ec9f85ef4430e79f9569886045d896df369";
+    hash = "sha256:8f3bc163405085343fc6db9746a8e0cd55503c939802ad2b35a466675a9c09cf";
   };
 
   nativeBuildInputs = [autoPatchelfHook];
