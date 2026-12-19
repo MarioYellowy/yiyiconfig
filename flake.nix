@@ -27,7 +27,6 @@
     nixpkgs,
     nixpkgs-unstable,
     home-manager,
-    hyprland,
     ...
   }: let
     system = "x86_64-linux";
@@ -63,7 +62,7 @@
         {
           nixpkgs.config.allowUnfree = true;
           nixpkgs.overlays = [
-            (final: prev: {
+            (final: _prev: {
               surrealdb-bin = final.callPackage ./home/dev/surrealdb-bin.nix {};
               surrealkit-bin = final.callPackage ./home/dev/surrealkit-bin.nix {};
             })
