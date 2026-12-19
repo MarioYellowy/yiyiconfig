@@ -46,16 +46,16 @@
     vlc
     dnsutils
     loupe
-    docker-compose
-    docker-compose-language-service
+    # docker-compose
+    # docker-compose-language-service
   ];
 
   system.stateVersion = "26.05"; # Did you read the comment?
   system.autoUpgrade.enable = true;
   system.autoUpgrade.allowReboot = false;
 
-  virtualisation.docker.enable = true;
-  virtualisation.podman.enable = true;
+  virtualisation.docker.enable = false;
+  virtualisation.podman.enable = false;
 
   zramSwap.enable = true;
 }

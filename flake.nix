@@ -31,11 +31,20 @@
     ...
   }: let
     system = "x86_64-linux";
+    pkgs = nixpkgs.legacyPackages.${system};
     pkgs-unstable = import nixpkgs-unstable {
       inherit system;
       config.allowUnfree = true;
     };
   in {
+    devShells.${system}.default = pkgs.mkShell {
+      packages = with pkgs; [
+        nixd
+        alejandra
+        statix
+        deadnix
+      ];
+    };
     templates = {
       rust = {
         path = ./flakes/rust;
@@ -43,7 +52,7 @@
       };
     };
 
-    defaultTemplate = self.templates.rust;
+    templates.default = self.templates.rust;
 
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       inherit system;

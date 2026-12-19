@@ -34,7 +34,6 @@
 
       # Extras
       handbrake
-      openshot-qt
       google-chrome
     ])
     ++ (with pkgs-unstable; [
@@ -45,7 +44,6 @@
       wev
       teams-for-linux
       #surrealdb
-      railway
       inkscape
       vesktop
       telegram-desktop
