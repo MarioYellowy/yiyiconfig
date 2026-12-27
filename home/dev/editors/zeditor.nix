@@ -33,7 +33,6 @@
 
       "catppuccin-icons"
       "discord-presence"
-      "everforest-blurred"
     ];
 
     themes = {
