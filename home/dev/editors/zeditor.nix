@@ -20,6 +20,7 @@
       "html"
       "markdownlint"
       "toml"
+      "xml"
 
       "ansible"
       "dockerfile"
