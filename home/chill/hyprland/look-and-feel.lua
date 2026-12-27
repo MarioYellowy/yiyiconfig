@@ -7,8 +7,8 @@ hl.config({
         allow_tearing    = false,
         layout           = "dwindle",
         col              = {
-            active_border   = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 },
-            inactive_border = "rgba(595959aa)",
+            active_border   = { colors = { "rgba(6cb6d9ee)", "rgba(e8eaedee)" }, angle = 45 },
+            inactive_border = "rgba(3a4a63aa)",
         },
     },
     decoration = {
