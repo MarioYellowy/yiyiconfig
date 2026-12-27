@@ -36,6 +36,10 @@
       "everforest-blurred"
     ];
 
+    themes = {
+      monochrome-blue-blurred = ./zed/themes/monochrome-blue-blurred.json;
+    };
+
     userSettings = {
       disable_ai = true;
       languages = {
@@ -145,8 +149,8 @@
 
       theme = {
         mode = "dark";
-        dark = "Everforest Blurred";
-        light = "Everforest Blurred";
+        dark = "Monochrome Blue Blurred";
+        light = "Monochrome Blue Blurred";
       };
 
       icon_theme = "Catppuccin Mocha";
