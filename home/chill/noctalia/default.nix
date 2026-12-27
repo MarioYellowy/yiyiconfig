@@ -11,19 +11,29 @@
     enable = true;
 
     settings = {
-      wallpaper = {
-        enabled = true;
-        default.path = ../../../assets/background.png;
-        transition_on_startup = true;
+      audio = {
+        enable_sounds = true;
+        notification_sound = ../../../assets/notification.wav;
+      };
+
+      control_center = {
+        shortcuts = [
+          {type = "wifi";}
+          {type = "bluetooth";}
+        ];
       };
 
       lockscreen = {
         fingerprint = false;
       };
 
-      audio = {
-        enable_sounds = true;
-        notification_sound = ../../../assets/notification.wav;
+      notification = {
+        history_retention_hours = 12;
+      };
+      wallpaper = {
+        enabled = true;
+        default.path = ../../../assets/background.png;
+        transition_on_startup = true;
       };
     };
   };
