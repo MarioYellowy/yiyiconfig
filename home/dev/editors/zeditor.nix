@@ -44,7 +44,7 @@
       disable_ai = true;
       languages = {
         Nix = {
-          language_servers = ["nixd"];
+          language_servers = ["nixd" "!nil" "..."];
           format_on_save = "on";
           formatter = {
             external = {
@@ -56,21 +56,21 @@
           ensure_final_newline_on_save = true;
         };
         Rust = {
-          language_servers = ["rust-analyzer"];
+          language_servers = ["rust-analyzer" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         "HTML" = {
-          language_servers = ["vscode-html-language-server"];
+          language_servers = ["vscode-html-language-server" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         JavaScript = {
-          language_servers = ["vtsls"];
+          language_servers = ["vtsls" "..."];
           format_on_save = "on";
           formatter = {
             language_server = {
@@ -81,7 +81,7 @@
           ensure_final_newline_on_save = true;
         };
         TypeScript = {
-          language_servers = ["vtsls" "eslint" "!typescript-language-server"];
+          language_servers = ["vtsls" "eslint" "!typescript-language-server" "..."];
           format_on_save = "on";
           formatter = [
             {code_action = "source.fixAll.eslint";}
@@ -94,49 +94,49 @@
           ensure_final_newline_on_save = true;
         };
         C = {
-          language_servers = ["clangd"];
+          language_servers = ["clangd" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         "C++" = {
-          language_servers = ["clangd"];
+          language_servers = ["clangd" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         Java = {
-          language_servers = ["jdtls"];
+          language_servers = ["jdtls" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         Just = {
-          language_servers = ["just-lsp"];
+          language_servers = ["just-lsp" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         Slint = {
-          language_servers = ["slint"];
+          language_servers = ["slint" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         Lua = {
-          language_servers = ["lua-language-server"];
+          language_servers = ["lua-language-server" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
           ensure_final_newline_on_save = true;
         };
         Markdown = {
-          language_servers = ["harper-ls"];
+          language_servers = ["harper-ls" "..."];
           format_on_save = "on";
           formatter = "language_server";
           soft_wrap = "bounded";
