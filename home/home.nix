@@ -44,7 +44,7 @@
       wev
       teams-for-linux
       #surrealdb
-      inkscape
+      graphite
       vesktop
       telegram-desktop
       uv

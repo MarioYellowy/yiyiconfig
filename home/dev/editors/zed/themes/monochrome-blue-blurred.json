@@ -40,6 +40,7 @@
         "icon.accent": null,
         "status_bar.background": "#000000e6",
         "title_bar.background": "#000000DD",
+        "title_bar.inactive_background": "#000000DD",
         "toolbar.background": "#050506AA",
         "tab_bar.background": "#000000AA",
         "tab.inactive_background": "#0a0b0d99",
